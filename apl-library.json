@@ -1,0 +1,20 @@
+{
+  "name": "ultrafast_pycocotools",
+  "package": "ultrafast-pycocotools",
+  "version": "1.0.0",
+  "title": "مكتبة ultrafast_pycocotools — مكتبة ultrafast_pycocotools للغة APL للغة APL",
+  "description": "مكتبة ultrafast_pycocotools للغة APL. كلمات عربية للغة APL تلف حزمة ultrafast_pycocotools.",
+  "entry": "ultrafast_pycocotools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ultrafast-pycocotools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ultrafast_pycocotools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ultrafast_pycocotools"
+}
